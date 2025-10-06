@@ -1,0 +1,19 @@
+# Email Configuration for Legal Assistant
+# Copy these settings to your .env file
+
+# Your Gmail address
+SENDER_EMAIL=your_email@gmail.com
+
+# Your Gmail App Password (not your regular password)
+# To get App Password: Gmail Settings > Security > 2-Step Verification > App Passwords
+SENDER_PASSWORD=your_app_password_here
+
+# Example:
+# SENDER_EMAIL=myemail@gmail.com
+# SENDER_PASSWORD=abcd efgh ijkl mnop
+
+# Instructions:
+# 1. Enable 2-Factor Authentication on your Gmail account
+# 2. Generate an App Password from Gmail Settings
+# 3. Add these credentials to your .env file
+# 4. The app will automatically send emails to client and lawyer
