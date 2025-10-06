@@ -1,1 +1,1 @@
-# AI-Legal-Assistant-
+# AI-Legal-Assistant
